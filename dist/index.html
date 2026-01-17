@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="K-Pop Zombie Road Warrior - Washington State Driver's Education Game">
+  <title>K-Pop Zombie Road Warrior | WA Driver's Ed</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+      background-color: #1c1917;
+      color: white;
+    }
+    #root {
+      width: 100%;
+      height: 100vh;
+      overflow: hidden;
+    }
+    /* Loading screen */
+    #loading {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100vh;
+      background: #1c1917;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      z-index: 9999;
+    }
+    #loading h1 {
+      color: #ffb6c1;
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+      font-weight: bold;
+      border: 4px solid black;
+      padding: 1rem 2rem;
+      background: #6366f1;
+    }
+    #loading p {
+      color: #facc15;
+    }
+    .spinner {
+      border: 4px solid #ffb6c1;
+      border-top: 4px solid black;
+      border-radius: 50%;
+      width: 50px;
+      height: 50px;
+      animation: spin 1s linear infinite;
+      margin-top: 1rem;
+    }
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+  </style>
+  <script type="module" crossorigin src="/kpop-zombie-driver-ed/assets/index-BA0XW4nu.js"></script>
+  <link rel="modulepreload" crossorigin href="/kpop-zombie-driver-ed/assets/three-_5KCVDI-.js">
+  <link rel="modulepreload" crossorigin href="/kpop-zombie-driver-ed/assets/react-three-C9O0nh81.js">
+  <link rel="stylesheet" crossorigin href="/kpop-zombie-driver-ed/assets/index-BfNrL0yD.css">
+</head>
+<body>
+  <div id="loading">
+    <h1>🚗 K-Pop Zombie Road Warrior 🧟</h1>
+    <p>Loading Washington State Driver's Ed...</p>
+    <div class="spinner"></div>
+  </div>
+  <div id="root"></div>
+</body>
+</html>
